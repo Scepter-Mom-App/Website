@@ -8,8 +8,8 @@
 <meta property="og:title" content="Scepter | Prayer for single mothers">
 <meta property="og:description" content="Come boldly. A personal prayer for whatever you're carrying today.">
 <meta name="theme-color" content="#F5F4F2">
-<link rel="preload" href="fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/schibsted-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/eb-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/eb-garamond-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   /* Fonts stored with the site (same files as the app; SIL Open Font License, see fonts/) */
   @font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/eb-garamond-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -57,8 +57,11 @@
 
   /* Hero */
   .hero{padding:56px 0 64px}
-  .hero h1{grid-column:1/-1;font-family:var(--serif);font-weight:400;font-size:clamp(68px,22vw,220px);line-height:.9;letter-spacing:-.02em;padding-bottom:.16em;color:var(--ink)}
-  .hero .bar{grid-column:1/-1;height:6px;background:var(--tyrian);margin:26px 0 30px;transform-origin:left;animation:draw 1.4s cubic-bezier(.6,0,.2,1) .2s both}
+  .hero-title{grid-column:1/-1;font-family:var(--serif);font-weight:500;font-style:normal;font-size:clamp(60px,16vw,132px);line-height:.95;letter-spacing:-.03em;color:var(--ink);margin-bottom:.35em;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;overflow-wrap:normal}
+  .hero-title em{font-style:italic;font-weight:400}
+  .mobile-break{display:none}
+  @media (max-width:599px){.mobile-break{display:inline}}
+  .hero .bar{grid-column:1/-1;height:6px;background:var(--tyrian);margin:0 0 30px;transform-origin:left;animation:draw 1.4s cubic-bezier(.6,0,.2,1) .2s both}
   @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
   @media (prefers-reduced-motion:reduce){.hero .bar{animation:none}}
   .hero .lede{grid-column:1/-1;font-size:21px;line-height:1.35;font-weight:500;letter-spacing:-.01em;max-width:22em;margin-bottom:30px}
@@ -69,7 +72,8 @@
   .hero .ref{grid-column:1/-1;margin-bottom:38px}
   .hero .actions{grid-column:1/-1}
 
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-family:var(--sans);font-weight:500;font-size:16px;letter-spacing:.005em;text-decoration:none;padding:18px 26px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer;transition:background .2s,border-color .2s}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-family:var(--sans);font-weight:500;font-size:16px;letter-spacing:.005em;text-decoration:none;min-height:48px;padding:16px 24px;border:1px solid var(--ink);border-radius:0;background:var(--ink);color:var(--paper);cursor:pointer;transition:background .2s,border-color .2s}
+  .btn:active{background:var(--tyrian);border-color:var(--tyrian)}
   .btn:hover{background:var(--tyrian);border-color:var(--tyrian)}
   .hero .fine{margin-top:14px;font-size:13px;color:var(--grey)}
 
@@ -77,7 +81,7 @@
   section.page{padding:72px 0;border-top:1px solid var(--rule)}
   .marker{grid-column:1/-1;font-size:13px;color:var(--grey);margin-bottom:22px;display:flex;gap:10px}
   .marker i{font-style:normal;color:var(--tyrian);font-weight:700}
-  h2{grid-column:1/-1;font-family:var(--serif);font-weight:400;font-size:clamp(34px,9vw,72px);line-height:1.04;letter-spacing:-.01em;margin-bottom:34px;max-width:13em}
+  h2{grid-column:1/-1;font-family:var(--serif);font-weight:400;font-size:clamp(34px,9vw,72px);line-height:1.08;letter-spacing:-.02em;margin-bottom:34px;max-width:13em}
 
   /* Burdens */
   .burdens{grid-column:1/-1;list-style:none}
@@ -109,7 +113,7 @@
   /* Steps: a true sequence */
   .steps{grid-column:1/-1;list-style:none;counter-reset:n}
   .steps li{counter-increment:n;display:grid;grid-template-columns:64px 1fr;gap:0 14px;padding:22px 0;border-top:1px solid var(--rule)}
-  .steps li::before{content:counter(n);font-weight:700;font-size:52px;line-height:.8;letter-spacing:-.05em;color:var(--tyrian);grid-row:span 2}
+  .steps li::before{content:counter(n);font-family:var(--serif);font-weight:400;font-size:52px;line-height:.8;letter-spacing:-.02em;color:var(--tyrian);grid-row:span 2}
   .steps strong{font-weight:500;font-size:18px}
   .steps span{color:var(--grey);font-size:16px;line-height:1.5}
 
@@ -134,7 +138,8 @@
   .plan{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:4px 16px;padding:22px 0;border-top:1px solid var(--rule)}
   .plan:last-child{border-bottom:1px solid var(--rule)}
   .plan strong{font-weight:500;font-size:18px}
-  .plan .price{font-weight:700;font-size:40px;letter-spacing:-.04em}
+  .plan .price{font-family:var(--serif);font-weight:500;font-size:40px;letter-spacing:-.02em}
+  .plan .price small{font-family:var(--sans)}
   .plan .price small{font-weight:400;font-size:15px;letter-spacing:0;color:var(--grey)}
   .plan span{grid-column:1/-1;color:var(--grey)}
   .plan span b{font-weight:500;color:var(--tyrian)}
@@ -234,7 +239,7 @@
 
 <section class="hero">
   <div class="grid">
-    <h1>Come boldly.</h1>
+    <h1 class="hero-title">Come <br class="mobile-break"><em>boldly.</em></h1>
     <div class="bar" aria-hidden="true"></div>
     <p class="lede">A personal prayer and Scripture for whatever you're carrying or celebrating today. Written for single mothers, in words that meet you where you are.</p>
     <p class="scripture"><sup>16</sup>Let's therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need.</p>
