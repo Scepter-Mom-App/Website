@@ -60,16 +60,16 @@
   .hero-title{grid-column:1/-1;font-family:var(--serif);font-weight:500;font-style:normal;font-size:clamp(60px,16vw,132px);line-height:.95;letter-spacing:-.03em;color:var(--ink);margin-bottom:.35em;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;overflow-wrap:normal}
   .hero-title em{font-style:italic;font-weight:400}
   .mobile-break{display:none}
-  @media (max-width:599px){.mobile-break{display:inline}}
+  @media (max-width:599px){.mobile-break{display:inline}.hero-title{font-size:clamp(76px,calc((100vw - 2 * var(--m)) * .385),240px)}}
   .hero .bar{grid-column:1/-1;height:6px;background:var(--tyrian);margin:0 0 30px;transform-origin:left;animation:draw 1.4s cubic-bezier(.6,0,.2,1) .2s both}
   @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
   @media (prefers-reduced-motion:reduce){.hero .bar{animation:none}}
   .hero .lede{grid-column:1/-1;font-size:21px;line-height:1.35;font-weight:500;letter-spacing:-.01em;max-width:22em;margin-bottom:30px}
   .scripture{font-family:var(--serif);font-size:20px;line-height:1.5;color:var(--ink)}
   .scripture sup{font-family:var(--sans);font-size:11px;font-weight:700;color:var(--tyrian);margin-right:4px;vertical-align:.55em}
-  .hero .scripture{grid-column:1/-1;max-width:24em;margin-bottom:6px}
+  .hero .verse{grid-column:1/-1;margin-bottom:38px}
+  .hero .scripture{max-width:24em;margin-bottom:12px}
   .ref{font-size:13px;color:var(--grey);letter-spacing:.02em}
-  .hero .ref{grid-column:1/-1;margin-bottom:38px}
   .hero .actions{grid-column:1/-1}
 
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-family:var(--sans);font-weight:500;font-size:16px;letter-spacing:.005em;text-decoration:none;min-height:48px;padding:16px 24px;border:1px solid var(--ink);border-radius:0;background:var(--ink);color:var(--paper);cursor:pointer;transition:background .2s,border-color .2s}
@@ -185,8 +185,8 @@
     .running .begin{grid-column:9/13}
     .hero{padding:80px 0 96px}
     .hero .lede{grid-column:1/7;font-size:26px}
-    .hero .scripture{grid-column:8/12;grid-row:3/5;font-size:22px}
-    .hero .ref{grid-column:8/12;grid-row:5}
+    .hero .verse{grid-column:8/12;grid-row:3/6;align-self:start;margin-bottom:0}
+    .hero .scripture{font-size:22px}
     .hero .actions{grid-column:1/7;grid-row:4/6;align-self:start}
     section.page{padding:120px 0}
     .marker{grid-column:1/4;flex-direction:column;gap:2px;margin:0}
@@ -242,8 +242,10 @@
     <h1 class="hero-title">Come <br class="mobile-break"><em>boldly.</em></h1>
     <div class="bar" aria-hidden="true"></div>
     <p class="lede">A personal prayer and Scripture for whatever you're carrying or celebrating today. Written for single mothers, in words that meet you where you are.</p>
+    <div class="verse">
     <p class="scripture"><sup>16</sup>Let's therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need.</p>
     <p class="ref">Hebrews 4:16</p>
+    </div>
     <div class="actions">
       <a href="#begin" class="btn">Receive your first prayer</a>
       <p class="fine">Free and private. It takes about a minute.</p>
