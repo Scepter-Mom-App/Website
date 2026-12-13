@@ -147,6 +147,11 @@
   .plan span b{font-weight:500;color:var(--tyrian)}
   .pricing .note,.contents + .note{grid-column:1/-1;margin-top:18px;color:var(--grey);max-width:30em}
   .faq details p a{color:var(--tyrian);text-underline-offset:3px}
+  /* Sponsor a mom (Barbara, 2026-12-13) */
+  .sponsor{grid-column:1/-1;margin-top:32px;padding-top:16px;border-top:1px solid var(--gilt);max-width:30em}
+  .sponsor p{font-family:var(--serif);font-size:20px;line-height:1.45}
+  .sponsor .ask{font-family:var(--sans);font-size:14px;margin-top:8px;color:var(--grey)}
+  .sponsor a{color:var(--tyrian);text-underline-offset:3px}
 
   /* FAQ */
   .faq details{grid-column:1/-1;border-top:1px solid var(--rule);padding:20px 0}
@@ -197,7 +202,7 @@
     section.page{padding:120px 0}
     .marker{grid-column:1/4;flex-direction:column;gap:2px;margin:0}
     h2{grid-column:4/13}
-    .burdens,.steps,.contents,.plans,.faq details,.pricing .note,.contents + .note{grid-column:4/12}
+    .burdens,.steps,.contents,.plans,.faq details,.pricing .note,.contents + .note,.pricing .sponsor{grid-column:4/12}
     .esther .body{grid-column:4/10;font-size:23px}
     .margin-note{grid-column:10/13;grid-row:2;margin-top:6px;align-self:start}
     .sample .intro{grid-column:4/11}
@@ -339,6 +344,10 @@
       <div class="plan"><strong>Monthly</strong><div class="price">$9.99<small> /mo</small></div><span>Cancel anytime.</span></div>
     </div>
     <p class="note">The full app opens soon. Both plans begin with a 7-day free trial. If you cancel a founding membership, rejoining is at the current price.</p>
+    <div class="sponsor">
+      <p>For every 10 memberships, we sponsor one for a mom who can&rsquo;t afford it right now.</p>
+      <p class="ask"><a href="mailto:hello@scepter.mom?subject=Sponsored%20membership%20request">Need one? Request a sponsored membership</a></p>
+    </div>
   </div>
 </section>
 
@@ -436,7 +445,7 @@
   <div class="grid">
     <p class="crisis">Scepter is not a substitute for professional counseling. If you're in crisis, <b>call or text 988</b>.</p>
     <p>Set in Schibsted Grotesk and EB Garamond. Scripture from the World English Bible, which is in the public domain. The purple is Tyrian, the dye once reserved for royalty.</p>
-    <p><a href="https://app.scepter.mom/how-prayers-are-written">How your prayers are written</a></p>
+    <p><a href="https://app.scepter.mom/how-prayers-are-written">How your prayers are written</a> · <a href="/churches/">For churches</a></p>
     <p>© 2026 Scepter. scepter.mom</p>
   </div>
 </footer>
