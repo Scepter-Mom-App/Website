@@ -154,6 +154,14 @@
   .faq details[open] summary::after{transform:rotate(45deg)}
   .faq details p{margin-top:12px;color:var(--grey);max-width:34em}
 
+  /* A note from Barbara (2026-12-13): set like a letter */
+  .note-letter .body{grid-column:1/-1;font-family:var(--serif);font-size:21px;line-height:1.55;max-width:30em}
+  .note-letter .body p+p{margin-top:18px}
+  .note-letter .close{font-style:italic}
+  .note-letter .sig{margin-top:26px}
+  .placeholder{font-family:var(--sans);font-size:15px;font-style:normal;color:var(--ink);outline:1px dashed var(--gilt);outline-offset:3px;padding:0 4px}
+  .placeholder b{font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--tyrian)}
+
   /* Signup: Tyrian purple, the old royal dye */
   .signup{background:var(--tyrian);color:#fff;border-top:none}
   .signup .marker{color:#E4BFD3}
@@ -176,6 +184,7 @@
   .colophon .crisis{grid-column:1/-1;font-size:15px;color:var(--ink);margin-bottom:18px;max-width:34em}
   .colophon .crisis b{color:var(--tyrian)}
   .colophon p{grid-column:1/-1}
+  .colophon a{color:var(--tyrian);text-underline-offset:3px}
 
   @media (min-width:820px){
     :root{--m:40px}
@@ -193,6 +202,7 @@
     h2{grid-column:4/13}
     .burdens,.steps,.contents,.plans,.faq details,.pricing .note{grid-column:4/12}
     .esther .body{grid-column:4/10;font-size:23px}
+    .note-letter .body{grid-column:4/10;font-size:23px}
     .margin-note{grid-column:10/13;grid-row:2;margin-top:6px;align-self:start}
     .sample .intro{grid-column:4/11}
     .leaf{grid-column:4/12;padding:56px 64px 44px}
@@ -356,9 +366,25 @@
   </div>
 </section>
 
+<section class="page note-letter">
+  <div class="grid">
+    <p class="marker"><i>IX</i> From Barbara</p>
+    <h2>A note from me</h2>
+    <div class="body">
+      <p>I'm Barbara, and I'm a single mom.</p>
+      <p>I know the mornings when there's no time to pray, and the nights when you can't stop thinking long enough to sleep. I know what it's like to carry everything and have no one ask how you're doing.</p>
+      <p>I built Scepter for those moments. Each morning, it gives you a verse and a prayer for what you're actually carrying that day. At night, it gives you a quiet place to set it all down. I wrote the night prayers myself, for the nights I've lived through, and for yours.</p>
+      <p>Scepter isn't meant to replace your own prayers, your church or your people. It's meant to help you begin, on the days when beginning feels hard.</p>
+      <p><span class="placeholder"><b>Placeholder</b> [One or two sentences only you can write: why this matters to you, or what you hope a mom feels when she opens it.]</span></p>
+      <p class="close">You are seen. You are not carrying this alone.</p>
+      <p class="sig">With love,<br>Barbara</p>
+    </div>
+  </div>
+</section>
+
 <section class="page signup" id="begin">
   <div class="grid">
-    <p class="marker"><i>IX</i> Begin</p>
+    <p class="marker"><i>X</i> Begin</p>
     <h2>Receive your first prayer.</h2>
     <p class="intro">Tell us what's on your heart, and we'll send a prayer written for you.</p>
 
@@ -421,6 +447,7 @@
   <div class="grid">
     <p class="crisis">Scepter is not a substitute for professional counseling. If you're in crisis, <b>call or text 988</b>.</p>
     <p>Set in Schibsted Grotesk and EB Garamond. Scripture from the World English Bible, which is in the public domain. The purple is Tyrian, the dye once reserved for royalty.</p>
+    <p><a href="https://app.scepter.mom/how-prayers-are-written">How your prayers are written</a></p>
     <p>© 2026 Scepter. scepter.mom</p>
   </div>
 </footer>
